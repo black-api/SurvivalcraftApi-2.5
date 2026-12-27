@@ -20,7 +20,7 @@ Go to the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/rele
 >
 > Requires a 64-bit ARM CPU and Android 6.0 or later.
 
-1. Download the file that starts with `[Android]` and ends with `.apk` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+1. Download the file that starts with `Android` and ends with `.apk` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
 2. Install it and open the app.
 3. On the first run, it may open a permission screen titled `所有文件访问` (All files access). Allow access for the app (`生存战争2.5 API插件版2.0`) or the app cannot run.
 
@@ -30,7 +30,7 @@ Go to the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/rele
 >
 > Requires a 64-bit ARM CPU and iOS 16.0 or later.
 
-1. Download the file that starts with `[iOS]` and ends with `.ipa` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+1. Download the file that starts with `iOS` and ends with `.ipa` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
 2. Sign the IPA with [i4Tools](https://www.i4.cn/) (爱思助手).
 3. We recommend the `Sign with your own Apple ID` option for a free signature. A signed IPA works only on your own device.
 
@@ -41,7 +41,7 @@ Go to the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/rele
 
 > Requires an x64 CPU, Windows 10 version 1607 or later, and a GPU driver that supports OpenGL ES 3.2. If the driver does not support OpenGL ES, the game switches to its built-in ANGLE compatibility mode, which needs Direct3D 9.
 
-1. Download the file that starts with `[Windows]` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+1. Download the file that starts with `Windows` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
 2. Extract it with your preferred archive tool.
 3. Run the `.exe` file <font color="red">from the extracted folder</font>.
 4. On the first launch, Windows may ask you to install [.NET Desktop Runtime 10.0](https://dotnet.microsoft.com/download/dotnet/10.0). Install it as requested and restart your PC.
@@ -53,7 +53,7 @@ Go to the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/rele
 
 > Requires an x64 CPU. For supported Linux versions, see [this page](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md#linux). The GPU driver must support OpenGL ES 3.2.
 
-1. Download the file that starts with `[Linux]` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest), then extract it with your preferred archive tool.
+1. Download the file that starts with `Linux` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest), then extract it with your preferred archive tool.
 2. Install these packages:
     * **dotnet-runtime-10.0**: .NET 10 runtime. See the [install guide](https://learn.microsoft.com/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website).
     * **libopenal-dev**: audio API. On Ubuntu, run `sudo apt-get install libopenal-dev`. Other distributions are similar.

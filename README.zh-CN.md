@@ -19,7 +19,7 @@
 >
 > 需要 64 位 ARM 架构 CPU，最低 Android 6.0
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Android]`，后缀为`.apk`的安装包
+1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`Android`，后缀为`.apk`的安装包
 2. 安装后运行
 3. 第一次运行可能会跳转到标题为`所有文件访问`的授权界面，请授权此 APP（名称：`生存战争2.5 API插件版2.0`），否则此 APP 无法运行
 
@@ -28,7 +28,7 @@
 >
 > 需要 64 位 ARM 架构 CPU，最低系统版本 16.0
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[iOS]`，后缀为`.ipa`的安装包
+1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`iOS`，后缀为`.ipa`的安装包
 2. 安装包下载后需要使用[爱思助手](https://www.i4.cn/)进行签名
 3. 推荐使用`登录自己的Apple ID`方式获取免费签名，签名后的 ipa 包仅自己可用
 
@@ -38,7 +38,7 @@
 ### Windows 系统看这里
 > 需要 x64 架构 CPU，最低 Windows 10 版本 1607，显卡驱动需要支持OpenGL ES 3.2 图形 API（若不支持，游戏会自动改用内置的 ANGLE 兼容模式，需要支持 Direct3D 9 图形 API）
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Windows]`，后缀为`.7z`的压缩包
+1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`Windows`，后缀为`.7z`的压缩包
 2. 使用您喜欢的解压缩软件进行解压
 3. 运行<font color="red">解压后</font>的`.exe`文件
 4. 第一次启动游戏，系统可能会提示您安装 [.NET 桌面运行时 10.0](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，请按提示完成安装并重启您的电脑
@@ -50,7 +50,7 @@
 ### Linux 系统看这里
 > 需要 x64 架构 CPU，最低系统版本详见 [此处](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md#linux)，显卡驱动需要支持 OpenGL ES 3.2 图形 API
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Linux]`，后缀为`.7z`的压缩包，之后使用您喜欢的解压缩软件进行解压
+1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`Linux`，后缀为`.7z`的压缩包，之后使用您喜欢的解压缩软件进行解压
 2. 安装以下包：
     * **dotnet-runtime-10.0** .NET 运行时 10.0，安装方法详见 [此处](https://learn.microsoft.com/zh-cn/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website)
     * **libopenal-dev** 一个声音API，对于 Ubuntu 系统可运行`sudo apt-get install libopenal-dev`来安装，其他分发版类似
