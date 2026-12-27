@@ -21,6 +21,19 @@ namespace Game {
             'F'
         ];
 
+        public static string Truncate(string text, int maxLength, string suffix = "...") {
+            if (string.IsNullOrEmpty(text) || maxLength <= 0) {
+                return string.Empty;
+            }
+            if (text.Length <= maxLength) {
+                return text;
+            }
+            if (suffix.Length >= maxLength) {
+                return text[..maxLength];
+            }
+            return text[..(maxLength - suffix.Length)] + suffix;
+        }
+
         public static int Compare(StringBuilder s1, string s2) {
             int num = 0;
             while (true) {
@@ -154,11 +167,11 @@ namespace Game {
         public static void AppendNumber(this StringBuilder stringBuilder, float value, int precision) {
             precision = Math.Min(Math.Max(precision, -30), 30);
             if (float.IsNegativeInfinity(value)) {
-                stringBuilder.Append("Infinity");
+                stringBuilder.Append("-Infinity");
                 return;
             }
             if (float.IsPositiveInfinity(value)) {
-                stringBuilder.Append("-Infinity");
+                stringBuilder.Append("Infinity");
                 return;
             }
             if (float.IsNaN(value)) {

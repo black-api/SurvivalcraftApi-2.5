@@ -212,6 +212,15 @@ namespace Engine {
 
         public static float Lerp(float x1, float x2, float f) => x1 + (x2 - x1) * f;
 
+        public static float InverseLerp(float x1, float x2, float value) {
+            if (x1 == x2) {
+                return 0f;
+            }
+            return Saturate((value - x1) / (x2 - x1));
+        }
+
+        public static bool Approximately(float x1, float x2, float epsilon = 1E-05f) => Abs(x1 - x2) <= epsilon;
+
         public static float SmoothStep(float min, float max, float x) {
             x = Clamp((x - min) / (max - min), 0f, 1f);
             return x * x * (3f - 2f * x);
