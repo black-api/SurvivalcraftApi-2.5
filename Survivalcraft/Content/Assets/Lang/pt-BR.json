@@ -3042,7 +3042,7 @@
       "Title": "Dropbox"
     },
     "39": {
-      "value": "\\n O jogo permite que você importe e exporte mundos para o Cartão SD para fins de compartilhamento e backup.\\n \\n\\n\\n Se o seu dispositivo não tiver um Cartão SD, uma pasta genérica de armazenamento externo será usada.\\n A localização dos dados no dispositivo normalmente é /sdcard/Survivalcraft2.4_API1.9\\n ",
+      "value": "\\n O jogo permite que você importe e exporte mundos para o Cartão SD para fins de compartilhamento e backup.\\n \\n\\n\\n Se o seu dispositivo não tiver um Cartão SD, uma pasta genérica de armazenamento externo será usada.\\n A localização dos dados no dispositivo normalmente é /sdcard/Survivalcraft2.5_API2.0\\n ",
       "Name": "SDCard",
       "Title": "Cartão SD",
       "DisabledPlatforms": "Ios, Windows81, WindowsPhone81, Desktop"

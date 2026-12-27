@@ -3112,7 +3112,7 @@
       "Title": "Dropbox"
     },
     "39": {
-      "value": "\\n Oyun, paylaşım ve yedekleme amacıyla dünyaları SD karta aktarmanıza ve SD karttan geri yüklemenize olanak tanır.\\n \\n\\n\\n Cihazınızda SD kart bulunmuyorsa, genel harici depolama klasörü kullanılacaktır.\\n Cihazdaki verilerin konumu normalde \/sdcard\/Survivalcraft2.4_API1.9'dur.\\n ",
+      "value": "\\n Oyun, paylaşım ve yedekleme amacıyla dünyaları SD karta aktarmanıza ve SD karttan geri yüklemenize olanak tanır.\\n \\n\\n\\n Cihazınızda SD kart bulunmuyorsa, genel harici depolama klasörü kullanılacaktır.\\n Cihazdaki verilerin konumu normalde \/sdcard\/Survivalcraft2.5_API2.0'dur.\\n ",
       "Name": "SDCard",
       "Title": "SD Card",
       "DisabledPlatforms": "Ios, Windows81, WindowsPhone81, Desktop"

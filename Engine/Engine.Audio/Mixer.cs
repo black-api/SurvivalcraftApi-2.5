@@ -131,10 +131,18 @@ namespace Engine.Audio {
             //}
         }*/
 
+        static int s_errorCount;
+        static AudioError s_lastError;
+
         public static AudioError CheckALError() {
             AudioError error = AL.GetError();
             if (error != AudioError.NoError) {
-                Log.Error($"OPENAL ERROR: {error}");
+                int n = System.Threading.Interlocked.Increment(ref s_errorCount);
+                // Avoid flooding logs when audio device is out of sources/buffers (common on OpenAL Soft).
+                if (n <= 5 || error != s_lastError || n % 500 == 0) {
+                    Log.Warning($"OpenAL: {error} (#{n})");
+                }
+                s_lastError = error;
             }
             return error;
         }

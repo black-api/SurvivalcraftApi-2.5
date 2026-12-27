@@ -377,7 +377,7 @@ namespace Game {
             TerrainChunk chunkAtCell3 = Terrain.GetChunkAtCell(x + 1, z);
             TerrainChunk chunkAtCell4 = Terrain.GetChunkAtCell(x, z - 1);
             TerrainChunk chunkAtCell5 = Terrain.GetChunkAtCell(x - 1, z);
-            int cellValueFast = chunkAtCell2.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF);
+            int cellValueFast = chunkAtCell2?.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF) ?? 0;
             int textureSlotCount = block.GetTextureSlotCount(value);
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
@@ -447,7 +447,7 @@ namespace Game {
                 indices.Array[count2 + 4] = count; //A
                 indices.Array[count2 + 5] = count + 3; //D
             }
-            cellValueFast = chunkAtCell3.GetCellValueFast((x + 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell3?.GetCellValueFast((x + 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -516,7 +516,7 @@ namespace Game {
                 indices2.Array[count4 + 4] = count3;
                 indices2.Array[count4 + 5] = count3 + 3;
             }
-            cellValueFast = chunkAtCell4.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF);
+            cellValueFast = chunkAtCell4?.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -585,7 +585,7 @@ namespace Game {
                 indices3.Array[count6 + 4] = count5 + 3;
                 indices3.Array[count6 + 5] = count5;
             }
-            cellValueFast = chunkAtCell5.GetCellValueFast((x - 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell5?.GetCellValueFast((x - 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -654,7 +654,7 @@ namespace Game {
                 indices4.Array[count8 + 4] = count7 + 3;
                 indices4.Array[count8 + 5] = count7;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y + 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y + 1, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -723,7 +723,7 @@ namespace Game {
                 indices5.Array[count10 + 4] = count9 + 3;
                 indices5.Array[count10 + 5] = count9;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y - 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y - 1, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -816,7 +816,7 @@ namespace Game {
             TerrainChunk chunkAtCell3 = Terrain.GetChunkAtCell(x + 1, z);
             TerrainChunk chunkAtCell4 = Terrain.GetChunkAtCell(x, z - 1);
             TerrainChunk chunkAtCell5 = Terrain.GetChunkAtCell(x - 1, z);
-            int cellValueFast = chunkAtCell2.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF);
+            int cellValueFast = chunkAtCell2?.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF) ?? 0;
             int textureSlotCount = block.GetTextureSlotCount(value);
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
@@ -886,7 +886,7 @@ namespace Game {
                 indices.Array[count2 + 4] = count;
                 indices.Array[count2 + 5] = count + 3;
             }
-            cellValueFast = chunkAtCell3.GetCellValueFast((x + 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell3?.GetCellValueFast((x + 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -955,7 +955,7 @@ namespace Game {
                 indices2.Array[count4 + 4] = count3;
                 indices2.Array[count4 + 5] = count3 + 3;
             }
-            cellValueFast = chunkAtCell4.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF);
+            cellValueFast = chunkAtCell4?.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1024,7 +1024,7 @@ namespace Game {
                 indices3.Array[count6 + 4] = count5 + 3;
                 indices3.Array[count6 + 5] = count5;
             }
-            cellValueFast = chunkAtCell5.GetCellValueFast((x - 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell5?.GetCellValueFast((x - 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1093,7 +1093,7 @@ namespace Game {
                 indices4.Array[count8 + 4] = count7 + 3;
                 indices4.Array[count8 + 5] = count7;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y + 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y + 1, z & 0xF) ?? 0;
             if (((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                     && block.ShouldGenerateFace(
                         SubsystemTerrain,
@@ -1166,7 +1166,7 @@ namespace Game {
                 indices5.Array[count10 + 4] = count9 + 3;
                 indices5.Array[count10 + 5] = count9;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y - 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y - 1, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1253,7 +1253,7 @@ namespace Game {
             TerrainChunk chunkAtCell3 = Terrain.GetChunkAtCell(x + 1, z);
             TerrainChunk chunkAtCell4 = Terrain.GetChunkAtCell(x, z - 1);
             TerrainChunk chunkAtCell5 = Terrain.GetChunkAtCell(x - 1, z);
-            int cellValueFast = chunkAtCell2.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF);
+            int cellValueFast = chunkAtCell2?.GetCellValueFast(x & 0xF, y, (z + 1) & 0xF) ?? 0;
             int textureSlotCount = block.GetTextureSlotCount(value);
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
@@ -1323,7 +1323,7 @@ namespace Game {
                 indices.Array[count2 + 4] = count;
                 indices.Array[count2 + 5] = count + 3;
             }
-            cellValueFast = chunkAtCell3.GetCellValueFast((x + 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell3?.GetCellValueFast((x + 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1392,7 +1392,7 @@ namespace Game {
                 indices2.Array[count4 + 4] = count3;
                 indices2.Array[count4 + 5] = count3 + 3;
             }
-            cellValueFast = chunkAtCell4.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF);
+            cellValueFast = chunkAtCell4?.GetCellValueFast(x & 0xF, y, (z - 1) & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1461,7 +1461,7 @@ namespace Game {
                 indices3.Array[count6 + 4] = count5 + 3;
                 indices3.Array[count6 + 5] = count5;
             }
-            cellValueFast = chunkAtCell5.GetCellValueFast((x - 1) & 0xF, y, z & 0xF);
+            cellValueFast = chunkAtCell5?.GetCellValueFast((x - 1) & 0xF, y, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1530,7 +1530,7 @@ namespace Game {
                 indices4.Array[count8 + 4] = count7 + 3;
                 indices4.Array[count8 + 5] = count7;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y + 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y + 1, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -1599,7 +1599,7 @@ namespace Game {
                 indices5.Array[count10 + 4] = count9 + 3;
                 indices5.Array[count10 + 5] = count9;
             }
-            cellValueFast = chunkAtCell.GetCellValueFast(x & 0xF, y - 1, z & 0xF);
+            cellValueFast = chunkAtCell?.GetCellValueFast(x & 0xF, y - 1, z & 0xF) ?? 0;
             if ((block.GenerateFacesForSameNeighbors || Terrain.ExtractContents(cellValueFast) != blockIndex)
                 && block.ShouldGenerateFace(
                     SubsystemTerrain,
@@ -2152,14 +2152,14 @@ namespace Game {
             int shadow = 0;
             TerrainChunk chunkAtCell = Terrain.GetChunkAtCell(x - 1, z);
             int num = TerrainChunk.CalculateCellIndex((x - 1) & 0xF, y, z & 0xF);
-            int cellValueFast = chunkAtCell.GetCellValueFast(num - 1);
-            int cellValueFast2 = chunkAtCell.GetCellValueFast(num);
+            int cellValueFast = chunkAtCell?.GetCellValueFast(num - 1) ?? 0;
+            int cellValueFast2 = chunkAtCell?.GetCellValueFast(num) ?? 0;
             CalculateCubeVertexLight(cellValueFast, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast2, ref light, ref shadow);
             TerrainChunk chunkAtCell2 = Terrain.GetChunkAtCell(x, z);
             int num2 = TerrainChunk.CalculateCellIndex(x & 0xF, y, z & 0xF);
-            int cellValueFast3 = chunkAtCell2.GetCellValueFast(num2 - 1);
-            int cellValueFast4 = chunkAtCell2.GetCellValueFast(num2);
+            int cellValueFast3 = chunkAtCell2?.GetCellValueFast(num2 - 1) ?? 0;
+            int cellValueFast4 = chunkAtCell2?.GetCellValueFast(num2) ?? 0;
             CalculateCubeVertexLight(cellValueFast3, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast4, ref light, ref shadow);
             return CombineLightAndShadow(light, shadow);
@@ -2170,14 +2170,14 @@ namespace Game {
             int shadow = 0;
             TerrainChunk chunkAtCell = Terrain.GetChunkAtCell(x, z - 1);
             int num = TerrainChunk.CalculateCellIndex(x & 0xF, y, (z - 1) & 0xF);
-            int cellValueFast = chunkAtCell.GetCellValueFast(num - 1);
-            int cellValueFast2 = chunkAtCell.GetCellValueFast(num);
+            int cellValueFast = chunkAtCell?.GetCellValueFast(num - 1) ?? 0;
+            int cellValueFast2 = chunkAtCell?.GetCellValueFast(num) ?? 0;
             CalculateCubeVertexLight(cellValueFast, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast2, ref light, ref shadow);
             TerrainChunk chunkAtCell2 = Terrain.GetChunkAtCell(x, z);
             int num2 = TerrainChunk.CalculateCellIndex(x & 0xF, y, z & 0xF);
-            int cellValueFast3 = chunkAtCell2.GetCellValueFast(num2 - 1);
-            int cellValueFast4 = chunkAtCell2.GetCellValueFast(num2);
+            int cellValueFast3 = chunkAtCell2?.GetCellValueFast(num2 - 1) ?? 0;
+            int cellValueFast4 = chunkAtCell2?.GetCellValueFast(num2) ?? 0;
             CalculateCubeVertexLight(cellValueFast3, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast4, ref light, ref shadow);
             return CombineLightAndShadow(light, shadow);
@@ -2188,14 +2188,14 @@ namespace Game {
             int shadow = 0;
             TerrainChunk chunkAtCell = Terrain.GetChunkAtCell(x - 1, z - 1);
             int num = TerrainChunk.CalculateCellIndex((x - 1) & 0xF, y, (z - 1) & 0xF);
-            int cellValueFast = chunkAtCell.GetCellValueFast(num - 1);
-            int cellValueFast2 = chunkAtCell.GetCellValueFast(num);
+            int cellValueFast = chunkAtCell?.GetCellValueFast(num - 1) ?? 0;
+            int cellValueFast2 = chunkAtCell?.GetCellValueFast(num) ?? 0;
             CalculateCubeVertexLight(cellValueFast, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast2, ref light, ref shadow);
             TerrainChunk chunkAtCell2 = Terrain.GetChunkAtCell(x, z - 1);
             int num2 = TerrainChunk.CalculateCellIndex(x & 0xF, y, (z - 1) & 0xF);
-            int cellValueFast3 = chunkAtCell2.GetCellValueFast(num2 - 1);
-            int cellValueFast4 = chunkAtCell2.GetCellValueFast(num2);
+            int cellValueFast3 = chunkAtCell2?.GetCellValueFast(num2 - 1) ?? 0;
+            int cellValueFast4 = chunkAtCell2?.GetCellValueFast(num2) ?? 0;
             CalculateCubeVertexLight(cellValueFast3, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast4, ref light, ref shadow);
             return CombineLightAndShadow(light, shadow);
@@ -2206,14 +2206,14 @@ namespace Game {
             int shadow = 0;
             TerrainChunk chunkAtCell = Terrain.GetChunkAtCell(x - 1, z - 1);
             int num = TerrainChunk.CalculateCellIndex((x - 1) & 0xF, y, (z - 1) & 0xF);
-            int cellValueFast = chunkAtCell.GetCellValueFast(num - 1);
-            int cellValueFast2 = chunkAtCell.GetCellValueFast(num);
+            int cellValueFast = chunkAtCell?.GetCellValueFast(num - 1) ?? 0;
+            int cellValueFast2 = chunkAtCell?.GetCellValueFast(num) ?? 0;
             CalculateCubeVertexLight(cellValueFast, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast2, ref light, ref shadow);
             TerrainChunk chunkAtCell2 = Terrain.GetChunkAtCell(x - 1, z);
             int num2 = TerrainChunk.CalculateCellIndex((x - 1) & 0xF, y, z & 0xF);
-            int cellValueFast3 = chunkAtCell2.GetCellValueFast(num2 - 1);
-            int cellValueFast4 = chunkAtCell2.GetCellValueFast(num2);
+            int cellValueFast3 = chunkAtCell2?.GetCellValueFast(num2 - 1) ?? 0;
+            int cellValueFast4 = chunkAtCell2?.GetCellValueFast(num2) ?? 0;
             CalculateCubeVertexLight(cellValueFast3, ref light, ref shadow);
             CalculateCubeVertexLight(cellValueFast4, ref light, ref shadow);
             return CombineLightAndShadow(light, shadow);

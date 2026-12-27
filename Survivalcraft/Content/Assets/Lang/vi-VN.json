@@ -3240,7 +3240,7 @@
       "Title": "Dropbox"
     },
     "39": {
-      "value": "\\n Trò chơi cho phép bạn nhập và xuất các thế giới vào Thẻ SD với mục đích chia sẻ và sao lưu.\\n \\n\\n\\n Nếu thiết bị của bạn không có Thẻ SD, thư mục lưu trữ ngoài chung sẽ được sử dụng.\\n Vị trí của dữ liệu trên thiết bị thường nằm tại /sdcard/Survivalcraft2.4_API1.8\\n ",
+      "value": "\\n Trò chơi cho phép bạn nhập và xuất các thế giới vào Thẻ SD với mục đích chia sẻ và sao lưu.\\n \\n\\n\\n Nếu thiết bị của bạn không có Thẻ SD, thư mục lưu trữ ngoài chung sẽ được sử dụng.\\n Vị trí của dữ liệu trên thiết bị thường nằm tại /sdcard/Survivalcraft2.5_API2.0\\n ",
       "Name": "Thẻ SD",
       "Title": "Thẻ SD (SDCard)",
       "DisabledPlatforms": "Ios, Windows81, WindowsPhone81, Desktop"

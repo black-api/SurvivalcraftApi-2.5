@@ -83,7 +83,9 @@ namespace Engine {
 
         public static void Error(string message) {
             Write(LogType.Error, message);
-#if !MOBILE
+#if DEBUG && !MOBILE
+            // Debug builds mirror the last error in the title bar; Release keeps the window
+            // title stable so a failed background HTTP fetch cannot rename the game window.
             Window.TitleSuffix = $" #{message}";
 #endif
         }

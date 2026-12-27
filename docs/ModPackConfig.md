@@ -122,7 +122,7 @@ targetDirectory 以 `/` 结尾时视为目录，文件名取 `fileName` 或 url 
     "version": "1.0.0",
     "author": "Someone",
     "homepage": "https://example.com/modpack",
-    "apiVersion": "1.9.4",
+    "apiVersion": "2.0.0.0",
     "description": "一个示例整合包",
     "icon": "icon.png",
     "items": [

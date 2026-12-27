@@ -77,7 +77,7 @@ YourMod/
   "Version": "1.0.0",
   "ApiVersion": "2.0.0.0",
   "Description": "Adds a creature using glTF model",
-  "ScVersion": "2.4",
+  "ScVersion": "2.5",
   "GameplayImpactLevel": "Cosmetic",
   "PackageName": "yourname.YourCreatureMod",
   "Author": "YourName"
@@ -138,7 +138,7 @@ YourMod/
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="SurvivalcraftAPI.Survivalcraft" Version="1.9.1.3" />
+    <PackageReference Include="SurvivalcraftAPI.Survivalcraft" Version="2.0.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -365,7 +365,7 @@ YourMod/
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="SurvivalcraftAPI.Survivalcraft" Version="1.9.1.3" />
+    <PackageReference Include="SurvivalcraftAPI.Survivalcraft" Version="2.0.0" />
   </ItemGroup>
 
   <ItemGroup>

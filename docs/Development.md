@@ -71,7 +71,7 @@
 
 ```
 请阅读此文档，帮我做一个在游戏中显示当前天气+距离晴天/下雨还有多久的生存战争插件版模组
-https://raw.atomgit.com/SC-SPM/SurvivalcraftApi/raw/SCAPI1.9/docs/HowToDevelopAMod.md
+https://raw.atomgit.com/SC-SPM/SurvivalcraftApi/raw/SCAPI2.0/docs/HowToDevelopAMod.md
 ```
 
 > AI Agent： 例如 [OpenClaw](https://openclaw.ai/)、[Claude Code](https://claude.com/product/claude-code)、[OpenCode](https://opencode.ai/)、[CodeBuddy](https://www.codebuddy.cn/) 等

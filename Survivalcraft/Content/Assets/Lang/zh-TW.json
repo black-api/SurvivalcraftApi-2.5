@@ -3056,7 +3056,7 @@
   },
   "Help": {
     "1": {
-      "value": "\\nAPI 版本發佈的模組格式為 scmod，只有在主頁-內容-模組管理器中有顯示的模組才是有效的。\\n在 Android 系統和 Windows 系統，你能在開啟格式為 scmod 的檔案時選擇插件版，即可完成模組的安裝。\\n手動安裝路徑：\\n安卓：/storage/emulated/0/Survivalcraft2.4_API1.9/Mods\\n其他系統：(解壓到的目錄)/Mods \\n\\n手動安裝模組具體操作：\\n用系統內建的檔案管理員或任何你喜歡的檔案管理員，找到你下載的格式為 scmod 的模組檔案，複製貼上到前述手動安裝路徑，最後重啟遊戲即可。\\n刪除模組同樣需要重啟遊戲才生效。",
+      "value": "\\nAPI 版本發佈的模組格式為 scmod，只有在主頁-內容-模組管理器中有顯示的模組才是有效的。\\n在 Android 系統和 Windows 系統，你能在開啟格式為 scmod 的檔案時選擇插件版，即可完成模組的安裝。\\n手動安裝路徑：\\n安卓：/storage/emulated/0/Survivalcraft2.5_API2.0/Mods\\n其他系統：(解壓到的目錄)/Mods \\n\\n手動安裝模組具體操作：\\n用系統內建的檔案管理員或任何你喜歡的檔案管理員，找到你下載的格式為 scmod 的模組檔案，複製貼上到前述手動安裝路徑，最後重啟遊戲即可。\\n刪除模組同樣需要重啟遊戲才生效。",
       "Name": "TutorialOfInstallingMods",
       "Title": "安裝模組教學"
     },
@@ -3256,7 +3256,7 @@
       "Title": "Dropbox"
     },
     "41": {
-      "value": "\\n遊戲允許你將世界存檔等檔案匯入和匯出到 SD 卡，以進行分享和備份。\\n\\n如果你的裝置沒有 SD 卡，將使用通用的內部儲存資料夾。\\n匯出的位置通常是 /sdcard/Survivalcraft2.4_API1.9\\n",
+      "value": "\\n遊戲允許你將世界存檔等檔案匯入和匯出到 SD 卡，以進行分享和備份。\\n\\n如果你的裝置沒有 SD 卡，將使用通用的內部儲存資料夾。\\n匯出的位置通常是 /sdcard/Survivalcraft2.5_API2.0\\n",
       "Name": "SDCard",
       "Title": "SD 卡",
       "DisabledPlatforms": "Ios, Windows81, WindowsPhone81, Desktop"

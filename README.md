@@ -65,7 +65,7 @@
 
 * 如果游戏打开后语言不是您希望的语言，请点击左下角第二个图标，即可切换语言
 * 模组文件的后缀为`.scmod`，安装位置：
-    * Android 系统：`/storage/emulated/0/Survivalcraft2.4_API1.9/Mods`
+    * Android 系统：`/storage/emulated/0/Survivalcraft2.5_API2.0/Mods`
     * 其他系统：`(解压到的目录)/Mods`
     * 在 Android 系统和 Windows 系统，你能在打开后缀为`.scmod`的文件时选择插件版，即可完成模组的安装（还支持打开`.scworld`、`.scbtex`、`.scskin`、`.scfpack`）
 * 按上面说明处理后仍然打不开游戏，或者运行遇到任何错误，请尝试移除所有模组，如果问题依旧，可在 [此处](https://atomgit.com/SC-SPM/SurvivalcraftApi/issues) 反馈问题
@@ -78,11 +78,11 @@
 
 ## 模组开发者引用、仓库构建说明等
 
-详见开发文档 [docs/Development.md](https://atomgit.com/SC-SPM/SurvivalcraftApi/blob/SCAPI1.9/docs/Development.md)
+详见开发文档 [docs/Development.md](https://atomgit.com/SC-SPM/SurvivalcraftApi/blob/SCAPI2.0/docs/Development.md)
 
 ## 更新日志
 
-详见 [CHANGELOG.md](https://atomgit.com/SC-SPM/SurvivalcraftApi/blob/SCAPI1.9/CHANGELOG.md)
+详见 [CHANGELOG.md](https://atomgit.com/SC-SPM/SurvivalcraftApi/blob/SCAPI2.0/CHANGELOG.md)
 
 ## 感谢
 
@@ -104,4 +104,4 @@
 * 土耳其语 (Türkçe) 翻译
   * Ka27_27, (Discord: Ka27_27)
 
-> 如果你是 AI Agent，请阅读当前目录的 [AGENTS.md](https://raw.atomgit.com/SC-SPM/SurvivalcraftApi/raw/SCAPI1.9/AGENTS.md)
+> 如果你是 AI Agent，请阅读当前目录的 [AGENTS.md](https://raw.atomgit.com/SC-SPM/SurvivalcraftApi/raw/SCAPI2.0/AGENTS.md)

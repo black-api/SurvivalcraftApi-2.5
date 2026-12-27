@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Comms/Comms.csproj" />
+  <Project Path="Engine.Linux/Engine.Linux.csproj" />
+  <Project Path="EntitySystem.Linux/EntitySystem.Linux.csproj" />
+  <Project Path="Survivalcraft.Linux/Survivalcraft.Linux.csproj" />
+</Solution>
