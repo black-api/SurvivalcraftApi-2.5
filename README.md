@@ -1,111 +1,116 @@
-﻿# SurvivalCraft API 生存战争插件版
+# Survivalcraft API
 
-## 介绍
+English | [简体中文](README.zh-CN.md)
 
-生存战争插件版是基于 Candy Rufus Game 开发的 [生存战争 Survivalcraft](https://kaalus.wordpress.com/) 二次开发的支持加载模组的版本
+## About
 
-## 2.5.45.0 与 API 2.0.0.0
+Survivalcraft API is a mod-enabled build based on the Survivalcraft game by Candy Rufus Games. It can load mods.
 
-首次进入旧世界时会在 `Worlds.backups` 保留原档。请预留一份世界副本的空间。详见[联机、模组兼容与回滚说明](docs/Upgrade25.md)。
+## 2.5.45.0 and API 2.0.0.0
 
-## 用户下载和使用说明
+The game keeps a backup of an old world in `Worlds.backups` when you open it for the first time. Leave space for one copy of the world on disk. See [multiplayer, mod compatibility and rollback notes](docs/Upgrade25.md).
 
-[点击此处](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 进入发布页来下载
+## Download and use
 
-### Android 安卓系统看这里
-> 当前发布暂未提供 Android APK，仅包含 Windows 和 Linux 版本。以下为后续构建 APK 时的说明。
+Go to the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) to download the game.
+
+### Android
+
+> This release does not include an Android APK. It includes Windows and Linux builds only. The steps below apply when an APK build is added later.
 >
-> 需要 64 位 ARM 架构 CPU，最低 Android 6.0
+> Requires a 64-bit ARM CPU and Android 6.0 or later.
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Android]`，后缀为`.apk`的安装包
-2. 安装后运行
-3. 第一次运行可能会跳转到标题为`所有文件访问`的授权界面，请授权此 APP（名称：`生存战争2.5 API插件版2.0`），否则此 APP 无法运行
+1. Download the file that starts with `[Android]` and ends with `.apk` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+2. Install it and open the app.
+3. On the first run, it may open a permission screen titled `所有文件访问` (All files access). Allow access for the app (`生存战争2.5 API插件版2.0`) or the app cannot run.
 
-### iOS、iPadOS 系统看这里
-> 当前发布暂未提供 iOS IPA，仅包含 Windows 和 Linux 版本。以下为后续构建 IPA 时的说明。
+### iOS and iPadOS
+
+> This release does not include an iOS IPA. It includes Windows and Linux builds only. The steps below apply when an IPA build is added later.
 >
-> 需要 64 位 ARM 架构 CPU，最低系统版本 16.0
+> Requires a 64-bit ARM CPU and iOS 16.0 or later.
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[iOS]`，后缀为`.ipa`的安装包
-2. 安装包下载后需要使用[爱思助手](https://www.i4.cn/)进行签名
-3. 推荐使用`登录自己的Apple ID`方式获取免费签名，签名后的 ipa 包仅自己可用
+1. Download the file that starts with `[iOS]` and ends with `.ipa` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+2. Sign the IPA with [i4Tools](https://www.i4.cn/) (爱思助手).
+3. We recommend the `Sign with your own Apple ID` option for a free signature. A signed IPA works only on your own device.
 
-> **重要** 
-> 由于 iOS、iPadOS 系统不支持 JIT 编译（参阅[此处](https://learn.microsoft.com/zh-cn/previous-versions/xamarin/ios/internals/limitations)），因此<font color="red">任何带`dll`文件的模组都不可用！</font>可等待后续完善的 Javascript 方式运行模组的更新
+> **Important**
+> iOS and iPadOS do not support JIT compilation (see [this page](https://learn.microsoft.com/previous-versions/xamarin/ios/internals/limitations)), so <font color="red">any mod that contains DLL files cannot work.</font> Wait for a later update with JavaScript mod support.
 
-### Windows 系统看这里
-> 需要 x64 架构 CPU，最低 Windows 10 版本 1607，显卡驱动需要支持OpenGL ES 3.2 图形 API（若不支持，游戏会自动改用内置的 ANGLE 兼容模式，需要支持 Direct3D 9 图形 API）
+### Windows
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Windows]`，后缀为`.7z`的压缩包
-2. 使用您喜欢的解压缩软件进行解压
-3. 运行<font color="red">解压后</font>的`.exe`文件
-4. 第一次启动游戏，系统可能会提示您安装 [.NET 桌面运行时 10.0](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，请按提示完成安装并重启您的电脑
-5. 如果启动没有任何反应，可能是因为您的 Windows 系统不完整，请尝试手动安装 [.NET 桌面运行时 10.0](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)；如果安装后仍然启动没有任何反应，请尝试运行游戏目录中的`Launch Game 启动游戏.bat`
-6. 如果显卡驱动不支持 OpenGL ES，游戏会自动改用内置的 ANGLE 兼容模式运行，并在游戏目录生成`UsingAngle`标记文件以便下次启动直接使用该模式；如果 ANGLE 模式初始化失败弹窗提示`ANGLE 兼容模式初始化失败`，请先尝试更新显卡驱动，若问题持续可删除游戏目录下的`UsingAngle`文件后重新启动游戏    
-如果更新显卡驱动后仍然弹窗，建议为您的电脑购买并装上五年内发布的显卡
-7. 如果弹窗提示`GLFW 窗口平台无法使用。请安装 Microsoft Visual C++ Redistributable，点击"确定"来打开下载页面。`，请按提示完成下载和安装。或者[点击此处](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version)打开下载页面
+> Requires an x64 CPU, Windows 10 version 1607 or later, and a GPU driver that supports OpenGL ES 3.2. If the driver does not support OpenGL ES, the game switches to its built-in ANGLE compatibility mode, which needs Direct3D 9.
 
-### Linux 系统看这里
-> 需要 x64 架构 CPU，最低系统版本详见 [此处](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md#linux)，显卡驱动需要支持 OpenGL ES 3.2 图形 API
+1. Download the file that starts with `[Windows]` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest).
+2. Extract it with your preferred archive tool.
+3. Run the `.exe` file <font color="red">from the extracted folder</font>.
+4. On the first launch, Windows may ask you to install [.NET Desktop Runtime 10.0](https://dotnet.microsoft.com/download/dotnet/10.0). Install it as requested and restart your PC.
+5. If nothing happens on launch, your Windows install may be incomplete. Install [.NET Desktop Runtime 10.0](https://dotnet.microsoft.com/download/dotnet/10.0) by hand. If it still does not start, run `Launch Game 启动游戏.bat` in the game folder.
+6. If the GPU driver does not support OpenGL ES, the game uses the built-in ANGLE mode and creates a `UsingAngle` marker file in the game folder, so later launches use that mode directly. If ANGLE fails and shows `ANGLE 兼容模式初始化失败` (ANGLE compatibility mode failed to start), update your GPU driver first. If the problem remains, delete the `UsingAngle` file and start the game again. If the message still appears after a driver update, use a graphics card released in the last five years.
+7. If a message says `GLFW 窗口平台无法使用。请安装 Microsoft Visual C++ Redistributable，点击"确定"来打开下载页面。` (GLFW window platform is not available. Install Microsoft Visual C++ Redistributable and click OK to open the download page), follow it and install the package. Or open the [download page](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version) directly.
 
-1. 从 [发布页](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest) 下载前缀为`[Linux]`，后缀为`.7z`的压缩包，之后使用您喜欢的解压缩软件进行解压
-2. 安装以下包：
-    * **dotnet-runtime-10.0** .NET 运行时 10.0，安装方法详见 [此处](https://learn.microsoft.com/zh-cn/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website)
-    * **libopenal-dev** 一个声音API，对于 Ubuntu 系统可运行`sudo apt-get install libopenal-dev`来安装，其他分发版类似
-    * **xsel** 一个剪贴板操作API，对于 Ubuntu 系统可运行`sudo apt-get install xsel`来安装
+### Linux
 
-3. 有两种启动方法：
-    * 在第 1 步解压出来的目录运行`dotnet Survivalcraft.dll`
-    * 同样在解压出来的目录，先运行`chmod +x Survivalcraft`来添加可执行权限（只需要一次），再双击`Survivalcraft`即可
+> Requires an x64 CPU. For supported Linux versions, see [this page](https://github.com/dotnet/core/blob/main/release-notes/10.0/supported-os.md#linux). The GPU driver must support OpenGL ES 3.2.
 
-### 网页版看这里
-> 需要支持 SharedArrayBuffer、OffscreenCanvas、Origin Private File System 等现代浏览器特性的浏览器，推荐使用最新版的 Chrome 浏览器。
+1. Download the file that starts with `[Linux]` and ends with `.7z` from the [releases page](https://github.com/black-api/SurvivalcraftApi-2.5/releases/latest), then extract it with your preferred archive tool.
+2. Install these packages:
+    * **dotnet-runtime-10.0**: .NET 10 runtime. See the [install guide](https://learn.microsoft.com/dotnet/core/install/linux?WT.mc_id=dotnet-35129-website).
+    * **libopenal-dev**: audio API. On Ubuntu, run `sudo apt-get install libopenal-dev`. Other distributions are similar.
+    * **xsel**: clipboard API. On Ubuntu, run `sudo apt-get install xsel`. Other distributions are similar.
+3. Start the game in one of two ways:
+    * In the folder from step 1, run `dotnet Survivalcraft.dll`.
+    * In the same folder, run `chmod +x Survivalcraft` once, then double-click `Survivalcraft`.
 
-1. 打开 [https://scapiweb.netlify.app/](https://scapiweb.netlify.app/) 即可游玩
+### Web version
 
-说明：完全不支持模组和运行 Javascript
+> Requires a browser with SharedArrayBuffer, OffscreenCanvas, Origin Private File System and other modern features. The latest Chrome is recommended.
 
-### 常见问题
+1. Open [https://scapiweb.netlify.app/](https://scapiweb.netlify.app/) to play.
 
-* 如果游戏打开后语言不是您希望的语言，请点击左下角第二个图标，即可切换语言
-* 模组文件的后缀为`.scmod`，安装位置：
-    * Android 系统：`/storage/emulated/0/Survivalcraft2.5_API2.0/Mods`
-    * 其他系统：`(解压到的目录)/Mods`
-    * 在 Android 系统和 Windows 系统，你能在打开后缀为`.scmod`的文件时选择插件版，即可完成模组的安装（还支持打开`.scworld`、`.scbtex`、`.scskin`、`.scfpack`）
-* 按上面说明处理后仍然打不开游戏，或者运行遇到任何错误，请尝试移除所有模组，如果问题依旧，可在 [此处](https://github.com/black-api/SurvivalcraftApi-2.5/issues) 反馈问题
-* 安装模组后打不开游戏，或者运行遇到任何错误，请先向模组作者反馈问题，如有必要再由模组作者向本仓库反馈问题
-* 如果 Windows 系统上游戏帧数不低但鼠标调整视角感觉卡顿，关闭系统设置-鼠标设置-增强指针精度，即可解决
-* 要取消 Windows 系统上的文件关联，游戏设置-设备兼容和日志-文件关联，禁用即可
-* 网页版打不开？请尝试更换更好的网络，如果还是不行，请打开 [https://scapiweb.netlify.app/dashboard.html](https://scapiweb.netlify.app/dashboard.html)，检测你的浏览器是否支持网页版所需的功能。这里推荐使用最新版的 Chrome 浏览器。
-* 网页版键盘操作没反应？请将输入法切换成英文模式
-* 还有更多问题？[点击此处](https://github.com/black-api/SurvivalcraftApi-2.5/issues) 提问，请务必详细描述
+Note: mods and JavaScript are not supported in the web version.
 
-## 模组开发者引用、仓库构建说明等
+### FAQ
 
-详见开发文档 [docs/Development.md](https://github.com/black-api/SurvivalcraftApi-2.5/blob/main/docs/Development.md)
+* If the game opens in the wrong language, click the second icon in the lower-left corner to change it.
+* Mod files use the `.scmod` extension. Install them here:
+    * Android: `/storage/emulated/0/Survivalcraft2.5_API2.0/Mods`
+    * Other systems: `(extracted folder)/Mods`
+    * On Android and Windows, you can open a `.scmod` file and choose this API build to install the mod. You can also open `.scworld`, `.scbtex`, `.scskin` and `.scfpack` files.
+* If the game still does not open after these steps, or you get an error, remove all mods first. If the problem remains, report it [here](https://github.com/black-api/SurvivalcraftApi-2.5/issues).
+* If the game fails to open or errors after you install a mod, report it to the mod author first. If needed, the mod author can report it to this repository.
+* On Windows, if the frame rate is fine but mouse camera movement feels laggy, turn off Settings > Mouse > Enhance pointer precision.
+* To remove Windows file associations, open Settings > Device compatibility and logs > File associations and turn them off.
+* Web version will not open? Try a better network connection. If it still fails, open [https://scapiweb.netlify.app/dashboard.html](https://scapiweb.netlify.app/dashboard.html) to check if your browser supports the required features. The latest Chrome is recommended.
+* Keyboard input does not work in the web version? Switch your input method to English mode.
+* More questions? Ask [here](https://github.com/black-api/SurvivalcraftApi-2.5/issues). Describe the problem in detail.
 
-## 更新日志
+## Mod developer references and build notes
 
-详见 [CHANGELOG.md](https://github.com/black-api/SurvivalcraftApi-2.5/blob/main/CHANGELOG.md)
+See the development docs: [docs/Development.md](https://github.com/black-api/SurvivalcraftApi-2.5/blob/main/docs/Development.md)
 
-## 感谢
+## Changelog
 
-* 西班牙语 (Español) 翻译
-  * 新的：JoãoCraft24 (Discord: joaocraft24sc)
-  * 补充：Samuelsan03 (Discord: samuelsan03)
-  * 旧的：
+See [CHANGELOG.md](https://github.com/black-api/SurvivalcraftApi-2.5/blob/main/CHANGELOG.md)
+
+## Credits
+
+* Spanish (Español) translation
+  * New: JoãoCraft24 (Discord: joaocraft24sc)
+  * Additions: Samuelsan03 (Discord: samuelsan03)
+  * Old:
     * Fire Dragon (Discord: firedragon4095)
     * Kike13 (Discord: .kike.04)
-* 越南语 (Tiếng Việt) 翻译
+* Vietnamese (Tiếng Việt) translation
   * Long (Discord: daylong89)
   * Tue (Discord: tuegaming3710)
-* 罗马尼亚语 (Română) 翻译
+* Romanian (Română) translation
   * NBG (Discord: nbgr)
-* 俄语 (Русский) 补充翻译
+* Russian (Русский) translation additions
   * Dasyukevich Pavel (VK: pawwel3l)
-* 葡萄牙语 (Português) 翻译
-  * Kitão Gameplay's (Discord：ekitonmjjefgs)
-* 土耳其语 (Türkçe) 翻译
-  * Ka27_27, (Discord: Ka27_27)
+* Portuguese (Português) translation
+  * Kitão Gameplay's (Discord: ekitonmjjefgs)
+* Turkish (Türkçe) translation
+  * Ka27_27 (Discord: Ka27_27)
 
-> 如果你是 AI Agent，请阅读当前目录的 [AGENTS.md](https://raw.githubusercontent.com/black-api/SurvivalcraftApi-2.5/main/AGENTS.md)
+> If you are an AI Agent, read [AGENTS.md](https://raw.githubusercontent.com/black-api/SurvivalcraftApi-2.5/main/AGENTS.md) in this folder.
