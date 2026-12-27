@@ -1,0 +1,20 @@
+<CanvasWidget xmlns="runtime-namespace:Game">
+
+  <CanvasWidget Size="960, 420" ClampToBounds="true" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <BevelledRectangleWidget Style="{Styles/DialogArea}" />
+    <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center" VerticalAlignment="Near" Margin="0, 12">
+
+      <ScrollPanelWidget Direction="Vertical" Margin="12, 0">
+        <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center">
+          <StackPanelWidget Name="NetworkStatisticsDialog.Rows" Direction="Vertical" HorizontalAlignment="Center" />
+        </StackPanelWidget>
+      </ScrollPanelWidget>
+
+      <CanvasWidget Size="0, 8" />
+
+      <BevelledButtonWidget Name="NetworkStatisticsDialog.CloseButton" Style="{Styles/ButtonStyle_160x60}" Text="[NetworkStatisticsDialog:Close]" HorizontalAlignment="Center" />
+
+    </StackPanelWidget>
+  </CanvasWidget>
+
+</CanvasWidget>

@@ -1,0 +1,133 @@
+<CanvasWidget xmlns="runtime-namespace:Game">
+
+  <CanvasWidget Size="640, 400" ClampToBounds="true" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <BevelledRectangleWidget Style="{Styles/DialogArea}" />
+    <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center" VerticalAlignment="Near" Margin="0, 15">
+      
+      <LabelWidget  Text="[EditMemoryBankDialog:1]" HorizontalAlignment="Center"/>
+
+      <CanvasWidget Size="0, 5" />
+
+      <CanvasWidget Size="Infinity, 50">
+        <LabelWidget  Color="128, 128, 128" Text="[EditMemoryBankDialog:2]" HorizontalAlignment="Center" TextAnchor="HorizontalCenter" WordWrap="true" Margin="30, 0"/>
+      </CanvasWidget>
+
+      <CanvasWidget Size="0, 15" />
+
+      <CanvasWidget Name="EditMemoryBankDialog.GridPanel" Margin="20, 0">
+
+        <BevelledRectangleWidget Style="{Styles/TextBoxArea}" />
+        <ScrollPanelWidget Direction="Vertical" Margin="3, 3">
+
+          <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center">
+
+            <LabelWidget Text="   0123456789ABCDEF" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" Margin="7, 10" VerticalAlignment="Center"/>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 0 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line0" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 1 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line1" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 2 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line2" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 3 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line3" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 4 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line4" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 5 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line5" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 6 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line6" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 7 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line7" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 8 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line8" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" 9 " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line9" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" A " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line10" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" B " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line11" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" C " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line12" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" D " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line13" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" E " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line14" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+            <StackPanelWidget Direction="Horizontal" Margin="7, 0">
+              <LabelWidget Text=" F " VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" Color="128, 128, 128" VerticalAlignment="Center"/>
+              <TextBoxWidget Name="EditMemoryBankDialog.Line15" Size="250, 30" MaximumLength="16" OverwriteMode="true" VectorFont="ref:mono" FontScale="1" FontSpacing="2, 0" TextureLinearFilter="false" VerticalAlignment="Center"/>
+            </StackPanelWidget>
+
+          </StackPanelWidget>
+        
+        </ScrollPanelWidget>
+      </CanvasWidget>
+
+      <StackPanelWidget Name="EditMemoryBankDialog.LinearPanel" Margin="20, 0" Direction="Vertical" HorizontalAlignment="Center">
+        <CanvasWidget Size="0, Infinity" />
+        <LabelWidget  Color="128, 128, 128" Text="[EditMemoryBankDialog:20]" HorizontalAlignment="Center" TextAnchor="HorizontalCenter" WordWrap="true" />
+        <CanvasWidget Size="0, 10" />
+        <CanvasWidget Size="504, 54" HorizontalAlignment="Center">
+          <BevelledRectangleWidget Style="{Styles/TextBoxArea}" />
+          <TextBoxWidget Name="EditMemoryBankDialog.LinearText" Size="500, 50" MaximumLength="256" VectorFont="ref:mono" FontScale="1" TextureLinearFilter="false" Margin="4, 2" />
+        </CanvasWidget>
+        <CanvasWidget Size="0, Infinity" />
+      </StackPanelWidget>
+      
+      <CanvasWidget Size="0, 15" />
+
+      <StackPanelWidget Direction="Horizontal" HorizontalAlignment="Center">
+        <BevelledButtonWidget Name="EditMemoryBankDialog.OK" Style="{Styles/ButtonStyle_160x60}" Text="[EditMemoryBankDialog:21]" Margin="20, 0" />
+        <BevelledButtonWidget Name="EditMemoryBankDialog.SwitchViewButton" Style="{Styles/ButtonStyle_160x60}" Margin="20, 0" />
+        <BevelledButtonWidget Name="EditMemoryBankDialog.Cancel" Style="{Styles/ButtonStyle_160x60}" Margin="20, 0" Text="[EditMemoryBankDialog:22]"/>
+      </StackPanelWidget>
+      
+    </StackPanelWidget>
+  </CanvasWidget>
+
+</CanvasWidget>

@@ -1,0 +1,19 @@
+<CanvasWidget xmlns="runtime-namespace:Game">
+
+  <StackPanelWidget Direction="Horizontal" VerticalAlignment="Center" Margin="0, 0">
+    <RectangleWidget Name="ServerItem.Icon" FillColor="255, 255, 255" OutlineColor="0, 0, 0, 0" Size="56, 56" Subtexture="{Textures/Atlas/WorldIcon}" VerticalAlignment="Center" />
+    <!-- 先测右侧延迟，左侧名称和详情按剩余宽度省略。 -->
+    <StackPanelWidget Direction="Horizontal" IsInverted="true" VerticalAlignment="Center">
+      <CanvasWidget Size="148, 56" VerticalAlignment="Center">
+        <LabelWidget Name="ServerItem.Ping" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="10, 0" />
+      </CanvasWidget>
+      <CanvasWidget Size="Infinity, 56" VerticalAlignment="Center" Margin="10, 0">
+        <StackPanelWidget Direction="Vertical" VerticalAlignment="Center">
+          <LabelWidget Name="ServerItem.Name" Ellipsis="true" />
+          <LabelWidget Name="ServerItem.Details" Color="128, 128, 128" Ellipsis="true" />
+        </StackPanelWidget>
+      </CanvasWidget>
+    </StackPanelWidget>
+  </StackPanelWidget>
+
+</CanvasWidget>

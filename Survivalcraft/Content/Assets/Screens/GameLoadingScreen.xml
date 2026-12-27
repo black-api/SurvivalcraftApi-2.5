@@ -1,0 +1,13 @@
+<Screen xmlns="runtime-namespace:Game">
+  <RectangleWidget FillColor="0, 0, 0" OutlineColor="0, 0, 0, 0" />
+  <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <LabelWidget Name="LoadingLabel" Text="[GameLoadingScreen:1]" HorizontalAlignment="Center" />
+    <LabelWidget Name="DetailLabel" Text="" WordWrap="true" TextAnchor="HorizontalCenter" Color="128, 128, 128" HorizontalAlignment="Center" Margin="0, 8" IsVisible="false" />
+    <CanvasWidget Size="0, 50"/>
+    <BusyBarWidget HorizontalAlignment="Center" VerticalAlignment="Center" LitBarColor="255, 255, 255" UnlitBarColor="64, 64, 64, 64"/>
+    <StackPanelWidget Name="LeavePanel" Direction="Vertical" HorizontalAlignment="Center" IsVisible="false">
+      <CanvasWidget Size="0, 50"/>
+      <BevelledButtonWidget Name="LeaveButton" Style="{Styles/ButtonStyle_160x60}" Text="[GameLoadingScreen:Cancel]" HorizontalAlignment="Center" />
+    </StackPanelWidget>
+  </StackPanelWidget>
+</Screen>

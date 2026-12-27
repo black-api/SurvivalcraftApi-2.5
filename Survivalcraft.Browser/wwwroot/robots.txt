@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scapiweb.netlify.app/sitemap.xml

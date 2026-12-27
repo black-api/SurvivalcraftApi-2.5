@@ -1,0 +1,43 @@
+<Screen xmlns="runtime-namespace:Game">
+
+  <PanoramaWidget />
+
+  <StackPanelWidget Direction="Horizontal">
+
+    <CanvasWidget Style="{Widgets/TopBarContents}" >
+      <LabelWidget Name="TopBar.Label" Text="[JoinGameScreen:Title]" />
+    </CanvasWidget>
+
+    <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center">
+
+      <StackPanelWidget Direction="Horizontal" HorizontalAlignment="Center" Margin="4, 10">
+        <BevelledButtonWidget Name="Lan" Style="{Styles/ButtonStyle_230x60}" Text="[JoinGameScreen:Lan]" VerticalAlignment="Center" />
+        <CanvasWidget Size="10, 0" />
+        <BevelledButtonWidget Name="Internet" Style="{Styles/ButtonStyle_230x60}" Text="[JoinGameScreen:Internet]" VerticalAlignment="Center" />
+      </StackPanelWidget>
+
+      <CanvasWidget Margin="10, 0">
+        <BevelledRectangleWidget Style="{Styles/Area}" />
+        <ListPanelWidget Name="ServersList" Direction="Vertical" HorizontalAlignment="Center" Margin="3, 3" ItemSize="56" SelectionColor="10, 70, 0, 90"/>
+        <StackPanelWidget Name="EmptyPanel" Direction="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="false">
+          <LabelWidget Name="EmptyLabel" Color="128, 128, 128" TextAnchor="HorizontalCenter" WordWrap="true" Margin="20, 10" />
+          <BusyBarWidget Name="SearchingBar" HorizontalAlignment="Center" LitBarColor="255, 255, 255" UnlitBarColor="64, 64, 64, 64" />
+        </StackPanelWidget>
+      </CanvasWidget>
+
+      <StackPanelWidget Direction="Horizontal" HorizontalAlignment="Center" Margin="4, 10">
+        <BevelledButtonWidget Name="Join" Style="{Styles/ButtonStyle_230x60}" Text="[JoinGameScreen:Join]" VerticalAlignment="Center">
+          <BevelledRectangleWidget Name="BevelledButton.Rectangle" CenterColor="50, 150, 35" BevelColor="50, 150, 35" />
+        </BevelledButtonWidget>
+        <CanvasWidget Size="10, 0" />
+        <BevelledButtonWidget Name="Address" Style="{Styles/ButtonStyle_230x60}" Text="[JoinGameScreen:Address]" VerticalAlignment="Center" />
+        <CanvasWidget Size="10, 0" />
+        <BevelledButtonWidget Name="Refresh" Style="{Styles/ButtonStyle_160x60}" Text="[JoinGameScreen:Refresh]" VerticalAlignment="Center" />
+        <CanvasWidget Size="Infinity, 0" />
+      </StackPanelWidget>
+
+    </StackPanelWidget>
+
+  </StackPanelWidget>
+
+</Screen>

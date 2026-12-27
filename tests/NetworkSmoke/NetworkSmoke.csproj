@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>Tests</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Configurations>Debug;Release;Recovery</Configurations>
+    <EntityAssembly>EntitySystem</EntityAssembly>
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildThisFileDirectory)..\..\Survivalcraft.Windows\bin\Debug</GameDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Recovery'">
+    <DefineConstants>$(DefineConstants);RECOVERY</DefineConstants>
+    <EntityAssembly>EntitySystem.Android.Net</EntityAssembly>
+  </PropertyGroup>
+  <!-- Exercise the exact binaries under test, without triggering game builds or repacking Content.zip. -->
+  <ItemGroup>
+    <Reference Include="Survivalcraft;Engine;$(EntityAssembly);Comms">
+      <HintPath>$(GameDir)\%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

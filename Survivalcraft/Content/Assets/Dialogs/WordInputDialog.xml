@@ -1,0 +1,29 @@
+<CanvasWidget xmlns="runtime-namespace:Game">
+
+  <CanvasWidget Size="780, 320" ClampToBounds="true" HorizontalAlignment="Center" VerticalAlignment="Center">
+    <BevelledRectangleWidget Style="{Styles/DialogArea}" />
+    <StackPanelWidget Direction="Vertical" HorizontalAlignment="Stretch" VerticalAlignment="Near" Margin="10, 10">
+      <LabelWidget Name="WordInputDialog.Title" FontScale="1.25" Color="255, 255, 255" HorizontalAlignment="Center" Margin="0, 5"/>
+      <CanvasWidget Margin="10, 4">
+        <BevelledRectangleWidget Size="Infinity, 50" Style="{Styles/TextBoxArea}" />
+        <TextBoxWidget Name="WordInputDialog.TextBox" Color="255, 255, 255" Margin="6, 0" VerticalAlignment="Center" HorizontalAlignment="Stretch" />
+      </CanvasWidget>
+      <LabelWidget Name="WordInputDialog.Message" FontScale="0.75" Color="255, 160, 96" HorizontalAlignment="Center" Margin="0, 2"/>
+      <StackPanelWidget Name="WordInputDialog.Suggestions" Direction="Horizontal" HorizontalAlignment="Center" Margin="0, 16">
+        <LinkWidget Name="WordInputDialog.Suggestion0" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+        <LinkWidget Name="WordInputDialog.Suggestion1" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+        <LinkWidget Name="WordInputDialog.Suggestion2" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+        <LinkWidget Name="WordInputDialog.Suggestion3" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+        <LinkWidget Name="WordInputDialog.Suggestion4" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+        <LinkWidget Name="WordInputDialog.Suggestion5" FontScale="0.75" Color="64, 192, 64" VerticalAlignment="Center" Margin="12, 0" />
+      </StackPanelWidget>
+      <CanvasWidget Size="0, Infinity" />
+      <StackPanelWidget Direction="Horizontal" HorizontalAlignment="Center">
+        <BevelledButtonWidget Name="WordInputDialog.OkButton" Text="[WordInputDialog:Ok]" Style="{Styles/ButtonStyle_160x60}" />
+        <CanvasWidget Size="40, 0" />
+        <BevelledButtonWidget Name="WordInputDialog.CancelButton" Text="[WordInputDialog:Cancel]" Style="{Styles/ButtonStyle_160x60}" />
+      </StackPanelWidget>
+    </StackPanelWidget>
+  </CanvasWidget>
+
+</CanvasWidget>

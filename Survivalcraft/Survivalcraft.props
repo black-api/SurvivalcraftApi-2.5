@@ -1,0 +1,33 @@
+<Project>
+    <Import Project="$(MSBuildThisFileDirectory)..\build\Common.props" />
+    <PropertyGroup>
+        <RootNamespace>Game</RootNamespace>
+        <GameContentZip>$(MSBuildProjectDirectory)/obj/$(Configuration)/Content.zip</GameContentZip>
+        <AssemblyName>Survivalcraft</AssemblyName>
+        <PackageId>SurvivalcraftAPI.Survivalcraft</PackageId>
+        <Product>Survivalcraft</Product>
+        <Title>SurvivalcraftAPI.Survivalcraft</Title><!--For NuGet Package-->
+        <ApplicationVersion>2.5.45.0</ApplicationVersion>
+        <AssemblyVersion>2.5.45.0</AssemblyVersion>
+        <FileVersion>2.5.45.0</FileVersion>
+        <OutputType>Exe</OutputType>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="$(MSBuildThisFileDirectory)..\Comms\Comms.csproj" />
+        <PackageReference Include="NuGet.Versioning" Version="8.0.1" />
+        <PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
+        <PackageReference Include="Markdig" Version="1.6.0" />
+        <PackageReference Include="Jint" Version="4.18.2" />
+        <PackageReference Include="NAudio.Flac.Unknown.Mod" Version="1.0.5" /><!--Source: https://github.com/XiaofengdiZhu/NAudio.Flac/ -->
+        <PackageReference Include="HarmonyX" Version="2.16.1" />
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="$(MSBuildThisFileDirectory)**\*.cs" Exclude="$(MSBuildThisFileDirectory)obj\**\*.cs"/>
+    </ItemGroup>
+    <!-- 每个平台独立构建资源包，避免并行构建覆盖或携带旧版 Content.zip。 -->
+    <Target Name="PackageGameContent" BeforeTargets="BeforeBuild"
+            Condition="'$(DesignTimeBuild)' != 'true' and '$(MSBuildProjectName)' != 'Survivalcraft' and '$(MSBuildProjectName)' != 'Survivalcraft.Windows'">
+        <MakeDir Directories="$(MSBuildProjectDirectory)\obj\$(Configuration)" />
+        <ZipDirectory SourceDirectory="$(MSBuildThisFileDirectory)Content" DestinationFile="$(GameContentZip)" Overwrite="true" />
+    </Target>
+</Project>

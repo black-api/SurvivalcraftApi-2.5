@@ -1,0 +1,110 @@
+<CanvasWidget xmlns="runtime-namespace:Game">
+
+  <PanoramaWidget />
+
+  <StackPanelWidget Direction="Horizontal">
+
+    <CanvasWidget Style="{Widgets/TopBarContents}" >
+      <LabelWidget Name="TopBar.Label" Text="[HostGameDialog:Title]" />
+    </CanvasWidget>
+
+    <StackPanelWidget Name="HostGameDialog.Content" Direction="Vertical" Margin="20, 14">
+
+      <CanvasWidget Name="HostGameDialog.List" Size="Infinity, Infinity">
+        <BevelledRectangleWidget Style="{Styles/Area}" />
+        <ScrollPanelWidget Name="HostGameDialog.ScrollPanel" Direction="Vertical" Margin="3, 3">
+          <StackPanelWidget Direction="Vertical" HorizontalAlignment="Center">
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.OpenToNetworkRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Hosted]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.OpenToNetworkButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.AddressRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Address]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <CanvasWidget Size="310, 60" VerticalAlignment="Center" Margin="20, 0">
+                <LabelWidget Name="HostGameDialog.Address" WordWrap="true" VerticalAlignment="Center" Margin="10, 0" />
+              </CanvasWidget>
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.PasswordRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Password]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <CanvasWidget Size="310, 60" VerticalAlignment="Center" Margin="20, 0">
+                <BevelledRectangleWidget Style="{Styles/TextBoxArea}" />
+                <TextBoxWidget Name="HostGameDialog.Password" Title="[HostGameDialog:PasswordHint]" Size="290, 56" VerticalAlignment="Center" MaximumLength="32" PasswordMode="true" Margin="10, 0" />
+              </CanvasWidget>
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.MaxPlayersRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:MaxPlayers]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <SliderWidget Name="HostGameDialog.MaxPlayersSlider" Size="Infinity, 60" Granularity="1" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.FriendlyFireRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:FriendlyFire]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.FriendlyFireButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.ExplosivesRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Explosives]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.ExplosivesButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.LavaRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Lava]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.LavaButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.SignMessagesRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:SignMessages]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <SliderWidget Name="HostGameDialog.SignMessagesSlider" Size="Infinity, 60" LabelWidth="136" Granularity="1" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.ViewDistanceRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:ViewDistance]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <SliderWidget Name="HostGameDialog.ViewDistanceSlider" Size="Infinity, 60" LabelWidth="136" Granularity="1" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.LanRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Lan]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.LanButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.InternetRow" Direction="Horizontal" Margin="0, 3">
+              <CanvasWidget Size="Infinity, 60" VerticalAlignment="Near">
+                <LabelWidget Text="[HostGameDialog:Internet]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              </CanvasWidget>
+              <StackPanelWidget Direction="Vertical" VerticalAlignment="Near" Margin="20, 0">
+                <BevelledButtonWidget Name="HostGameDialog.InternetButton" Style="{Styles/ButtonStyle_310x60}" HorizontalAlignment="Near" />
+                <CanvasWidget Name="HostGameDialog.InternetStatusArea" Size="380, -1" HorizontalAlignment="Near">
+                  <LabelWidget Name="HostGameDialog.InternetStatus" WordWrap="true" Margin="10, 8" />
+                </CanvasWidget>
+              </StackPanelWidget>
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.CheatChecksRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:CheatChecks]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.CheatChecksButton" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.BannedRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:Banned]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <BevelledButtonWidget Name="HostGameDialog.BannedButton" Text="[HostGameDialog:Edit]" Style="{Styles/ButtonStyle_310x60}" VerticalAlignment="Center" Margin="20, 0" />
+            </UniformSpacingPanelWidget>
+
+            <UniformSpacingPanelWidget Name="HostGameDialog.HostOnlyRow" Direction="Horizontal" Margin="0, 3">
+              <LabelWidget Text="[HostGameDialog:HostOnly]" WordWrap="true" TextAnchor="Right" Color="128, 128, 128" HorizontalAlignment="Far" VerticalAlignment="Center" Margin="20, 0" />
+              <CheckboxWidget Name="HostGameDialog.HostOnlyCheckbox" VerticalAlignment="Center" IsAutoCheckingEnabled="false" Margin="20, 14" />
+            </UniformSpacingPanelWidget>
+
+          </StackPanelWidget>
+        </ScrollPanelWidget>
+      </CanvasWidget>
+
+    </StackPanelWidget>
+
+  </StackPanelWidget>
+
+  <ClearWidget ClearColor="false" ClearDepth="true" Depth="1"/>
+
+</CanvasWidget>
