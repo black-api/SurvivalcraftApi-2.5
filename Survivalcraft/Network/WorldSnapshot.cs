@@ -40,6 +40,8 @@ public sealed class WorldSnapshot {
 
     internal const byte FormatVersion = 3;
 
+    internal const byte LegacyFormatVersion = 2;
+
     private const int FirstDynamicBlockIndex = BlocksManager.SurvivalCraftBlockCount + 1;
 
     private const int MaxDynamicBlockOverrideNameLength = 128;
@@ -183,12 +185,15 @@ public sealed class WorldSnapshot {
         if (!PayloadMagic.Read(reader, Magic)) {
             throw new InvalidOperationException("Not a world snapshot.");
         }
-        byte b = reader.ReadByte();
-        if (b != FormatVersion) {
-            throw new InvalidOperationException($"World snapshot format {b}, expected {(byte)FormatVersion}.");
+        byte format = reader.ReadByte();
+        if (format != FormatVersion && format != LegacyFormatVersion) {
+            throw new InvalidOperationException($"World snapshot format {format}, expected {FormatVersion} or {LegacyFormatVersion}.");
         }
-        Dictionary<int, string> blockOverrides = ReadBlockOverrides(reader);
-        NetworkModProfile.ValidateSnapshotBlockOverrides(blockOverrides);
+        bool legacy = format == LegacyFormatVersion;
+        Dictionary<int, string> blockOverrides = legacy ? NetworkModProfile.CreateBlockMapping() : ReadBlockOverrides(reader);
+        if (!legacy) {
+            NetworkModProfile.ValidateSnapshotBlockOverrides(blockOverrides);
+        }
         // 先用宿主方块表校验世界设置和家具，再解析；否则旧存档里位于客户端初始分配范围外的动态方块会被误判为未知内容。
         bool[] effectiveKnownBlocks = BuildKnownBlocks(knownBlocks, blockOverrides);
         WorldSnapshot worldSnapshot = new WorldSnapshot {

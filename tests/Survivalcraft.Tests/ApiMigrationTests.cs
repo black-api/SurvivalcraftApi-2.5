@@ -228,6 +228,18 @@ internal static class ApiMigrationTests {
         check(decodedWorld.BlockOverrides.TryGetValue(977, out string decodedName) && decodedName == nameof(DirtBlock)
             && decodedWorld.WorldSettings.TerrainBlockIndex == 977,
             "snapshot carries host block mapping before terrain validation");
+        byte[] modernWorld = new WorldSnapshot {
+            WorldSettings = new WorldSettings { TerrainBlockIndex = 977 }
+        }.Write();
+        // Format 2 has no block override table; only the version byte and payload remain.
+        byte[] legacyWorld = new byte[modernWorld.Length - 1];
+        Array.Copy(modernWorld, 0, legacyWorld, 0, 5);
+        legacyWorld[4] = 2;
+        Array.Copy(modernWorld, 6, legacyWorld, 5, modernWorld.Length - 6);
+        WorldSnapshot legacyDecoded = WorldSnapshot.Read(legacyWorld, null);
+        check(legacyDecoded.WorldSettings.TerrainBlockIndex == 977
+            && legacyDecoded.BlockOverrides.TryGetValue(977, out string legacyName) && legacyName == nameof(DirtBlock),
+            "legacy format 2 snapshot accepted with local dynamic block mapping");
         bool rejectedStaticSlot = false;
         try {
             new WorldSnapshot { BlockOverrides = new Dictionary<int, string> { [299] = nameof(DirtBlock) } }.Write();
